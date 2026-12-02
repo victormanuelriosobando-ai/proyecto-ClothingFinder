@@ -20,16 +20,13 @@
       <a class="nav-link {% if request.resolver_match.url_name == 'panel' %}active{% endif %}"
         href="{% url 'panel' %}">▦ &nbsp; Panel principal</a>
 
-      {% include 'finder/_menu_modulo.html' with slug='usuarios' etiqueta='Usuarios' icono='♙' listar='Listado de
-      usuarios' nuevo='Registrar usuario' %}
-      {% include 'finder/_menu_modulo.html' with slug='tiendas' etiqueta='Tiendas' icono='▣' listar='Listar tiendas'
-      nuevo='Registrar tienda' %}
-      {% include 'finder/_menu_modulo.html' with slug='productos' etiqueta='Productos' icono='◇' listar='Listar
-      productos' nuevo='Registrar producto' %}
-      {% include 'finder/_menu_modulo.html' with slug='resenas' etiqueta='Reseñas' icono='☆' listar='Listar reseñas'
-      nuevo='Registrar reseña' %}
-      {% include 'finder/_menu_modulo.html' with slug='reportes' etiqueta='Reportes' icono='⚑' listar='Listar reportes'
-      nuevo='Crear reporte' %}
+      
+      
+      {% include 'finder/_menu_modulo.html' with slug='usuarios' etiqueta='Usuarios' icono='♙' listar='Listado de usuarios' nuevo='Registrar usuario' %}
+      {% include 'finder/_menu_modulo.html' with slug='tiendas' etiqueta='Tiendas' icono='▣' listar='Listar tiendas' nuevo='Registrar tienda' %}
+      {% include 'finder/_menu_modulo.html' with slug='productos' etiqueta='Productos' icono='◇' listar='Listar productos' nuevo='Registrar producto' %}
+      {% include 'finder/_menu_modulo.html' with slug='resenas' etiqueta='Reseñas' icono='☆' listar='Listar reseñas' nuevo='Registrar reseña' %}
+{% include 'finder/_menu_modulo.html' with slug='reportes' etiqueta='Reportes' icono='⚑' listar='Listar reportes' nuevo='Crear reporte' %}
 
       <a class="nav-link" href="{% url 'landing' %}">↗ &nbsp; Ver sitio público</a>
       <form method="post" action="{% url 'logout' %}">{% csrf_token %}
